@@ -1,0 +1,28 @@
+body {
+  background-color: pink;
+}
+
+.navbar {
+  background-color: black;
+  padding: 15px;
+  text-align: center;
+}
+
+.navbar ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  display: inline-flex;
+  gap: 20px;
+}
+
+.navbar a {
+  color: pink;
+  text-decoration: none;
+  font-weight: bold;
+  font-size: 18px;
+}
+
+.navbar a:hover {
+  color: white;
+}
